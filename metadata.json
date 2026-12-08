@@ -1,0 +1,6 @@
+{
+  "name": "ЛайфСим — Симулятор жизни и стройки",
+  "description": "Стройте дома, создавайте уникальных персонажей, подбирайте гардероб, развивайте карьеру и управляйте повседневной жизнью.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
